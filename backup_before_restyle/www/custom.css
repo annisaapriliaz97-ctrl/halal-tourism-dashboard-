@@ -1,0 +1,457 @@
+/* ==============================================================================
+   Halal Tourism Intelligence Dashboard - Custom Stylesheet
+   Strict Color Palette & Typography Specifications
+   ============================================================================== */
+
+:root {
+  /* System Font Stacks with Comprehensive International Fallbacks */
+  --font-heading: "Georgia", "Times New Roman", "Noto Serif", serif;
+  --font-main: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans",
+               "Segoe UI", Tahoma, "Noto Naskh Arabic", /* Arabic / Urdu */
+               "Leelawadee UI", "Noto Sans Thai",      /* Thai */
+               "Yu Gothic", "Meiryo", "Noto Sans JP",   /* Japanese */
+               "Malgun Gothic", "Noto Sans KR",         /* Korean */
+               "Microsoft YaHei", "Noto Sans SC",       /* Chinese */
+               sans-serif;
+  
+  /* Strict Palette Tokens */
+  --brand-primary: #5798D7;
+  --brand-secondary: #B9C255;
+  --bg-page: #E6F1FA;
+  --card-bg: #FFFFFF;
+  --dark-navy: #132E4F;
+  --navy-muted: #3C5A80;
+  --navy-light: #52759E;
+  --border-light: #D0E2F2;
+  --border-subtle: #E1EDF7;
+  --shadow-sm: 0 2px 6px rgba(19, 46, 79, 0.05);
+  --shadow-md: 0 4px 16px rgba(19, 46, 79, 0.08);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+/* Base resets & typography */
+html, body {
+  background-color: var(--bg-page) !important;
+  color: var(--dark-navy) !important;
+  font-family: var(--font-main) !important;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .card-title, .navbar-brand {
+  font-family: var(--font-heading) !important;
+  color: var(--dark-navy) !important;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Top Navbar Styling */
+.navbar {
+  background-color: #FFFFFF !important;
+  border-bottom: 2px solid var(--border-light) !important;
+  box-shadow: var(--shadow-sm);
+  padding: 0.6rem 1.2rem !important;
+}
+
+.navbar-brand {
+  font-size: 1.25rem !important;
+  color: var(--dark-navy) !important;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.nav-link {
+  font-family: var(--font-main) !important;
+  font-weight: 600 !important;
+  color: var(--navy-muted) !important;
+  padding: 0.5rem 0.9rem !important;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--brand-primary) !important;
+  background-color: var(--bg-page);
+}
+
+.nav-link.active {
+  color: var(--brand-primary) !important;
+  background-color: #EBF4FC !important;
+  border-bottom: 3px solid var(--brand-primary);
+}
+
+/* Navbar action items: Business Model button & Language select */
+.navbar-nav.ms-auto {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-business-model {
+  background: linear-gradient(135deg, #5798D7, #4582BF) !important;
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;
+  padding: 0.45rem 1rem !important;
+  border-radius: 20px !important;
+  border: none !important;
+  box-shadow: 0 2px 6px rgba(87, 152, 215, 0.35);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-business-model:hover {
+  background: linear-gradient(135deg, #4582BF, #376F9F) !important;
+  box-shadow: 0 4px 10px rgba(87, 152, 215, 0.45);
+  transform: translateY(-1px);
+}
+
+.lang-select-container {
+  min-width: 140px;
+}
+
+.lang-select-container .form-select {
+  border-radius: 20px !important;
+  border: 1px solid var(--border-light) !important;
+  font-size: 0.85rem !important;
+  font-weight: 600;
+  color: var(--dark-navy);
+  padding: 0.35rem 1.8rem 0.35rem 0.8rem;
+  background-color: #FFFFFF;
+}
+
+/* Cards & Layout */
+.card {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-light) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.card-header {
+  background-color: #FFFFFF !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+  padding: 0.9rem 1.2rem !important;
+  font-weight: 700;
+  font-family: var(--font-heading) !important;
+}
+
+.card-body {
+  padding: 1.2rem !important;
+}
+
+/* Value Boxes */
+.value-box {
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--border-light) !important;
+  box-shadow: var(--shadow-sm);
+  padding: 1rem 1.2rem !important;
+  background-color: #FFFFFF !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.value-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+}
+
+.value-box-mosque::before { background-color: var(--brand-secondary); }
+.value-box-restaurant::before { background-color: var(--brand-primary); }
+.value-box-destination::before { background-color: var(--dark-navy); }
+.value-box-country::before { background-color: #D4704B; }
+
+.vb-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.3rem;
+}
+
+.vb-value {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--dark-navy);
+  font-family: var(--font-heading);
+  line-height: 1.1;
+}
+
+.vb-subtext {
+  font-size: 0.8rem;
+  color: var(--navy-muted);
+  margin-top: 0.3rem;
+}
+
+/* Global Filter Bar */
+.filter-card {
+  background: #FFFFFF !important;
+  border: 1px solid var(--border-light) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 0.9rem 1.2rem !important;
+  margin-bottom: 1.25rem;
+}
+
+.filter-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy-muted);
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+/* Leaflet Customizations */
+.leaflet-container {
+  font-family: var(--font-main) !important;
+  border-radius: var(--radius-md);
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: var(--radius-sm) !important;
+  font-family: var(--font-main) !important;
+  color: var(--dark-navy) !important;
+  box-shadow: var(--shadow-md) !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.4 !important;
+  font-size: 0.85rem !important;
+}
+
+.map-popup-header {
+  padding: 0.6rem 0.8rem;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+}
+
+.map-popup-header.mosque { background-color: #7A8522; }
+.map-popup-header.restaurant { background-color: #2D6CA8; }
+.map-popup-header.destination { background-color: #163456; }
+
+.map-popup-body {
+  padding: 0.75rem 0.85rem;
+}
+
+.map-popup-row {
+  margin-bottom: 0.3rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.map-popup-label {
+  color: var(--navy-muted);
+  font-weight: 600;
+}
+
+.map-popup-val {
+  color: var(--dark-navy);
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Quick Zoom Buttons */
+.map-zoom-bar {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-zoom {
+  background-color: #FFFFFF !important;
+  border: 1px solid var(--border-light) !important;
+  color: var(--dark-navy) !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  padding: 0.35rem 0.75rem !important;
+  border-radius: 20px !important;
+  transition: all 0.15s ease;
+}
+
+.btn-zoom:hover, .btn-zoom.active {
+  background-color: var(--brand-primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--brand-primary) !important;
+}
+
+/* Chart captions & takeaways */
+.chart-caption {
+  font-size: 0.82rem;
+  color: var(--navy-muted);
+  background-color: #F3F8FC;
+  border-left: 3px solid var(--brand-primary);
+  padding: 0.5rem 0.8rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-top: 0.6rem;
+}
+
+/* Regression Cards & Math */
+.math-equation-box {
+  background: #F4F8FC;
+  border: 1px dashed var(--brand-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  font-size: 1.05rem;
+  text-align: center;
+  color: var(--dark-navy);
+  margin-bottom: 1rem;
+  font-family: var(--font-heading);
+}
+
+.regression-metric-pill {
+  display: inline-block;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--navy-muted);
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.regression-metric-pill b {
+  color: var(--dark-navy);
+}
+
+/* Data Table styling */
+.dataTable {
+  font-family: var(--font-main) !important;
+  font-size: 0.85rem !important;
+  border-collapse: collapse !important;
+}
+
+.dataTable thead th {
+  background-color: #F3F8FD !important;
+  color: var(--dark-navy) !important;
+  font-weight: 700 !important;
+  border-bottom: 2px solid var(--border-light) !important;
+}
+
+.dataTable tbody tr:hover {
+  background-color: #EBF4FC !important;
+}
+
+/* Business Model Canvas Modal */
+.modal-bmc .modal-dialog {
+  max-width: 95vw;
+}
+
+.modal-bmc .modal-content {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  background-color: #FAFDFE;
+}
+
+.modal-bmc .modal-header {
+  background-color: #FFFFFF;
+  border-bottom: 2px solid var(--border-light);
+  padding: 1.2rem 1.8rem;
+}
+
+.bmc-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: minmax(130px, auto);
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+}
+
+.bmc-box {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.bmc-box-header {
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--dark-navy);
+  border-bottom: 2px solid var(--brand-primary);
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.6rem;
+  font-family: var(--font-heading);
+}
+
+.bmc-bullet {
+  font-size: 0.82rem;
+  color: var(--navy-muted);
+  margin-bottom: 0.45rem;
+  line-height: 1.35;
+}
+
+.bmc-bullet b {
+  color: var(--dark-navy);
+}
+
+.bmc-evidence-tag {
+  display: inline-block;
+  background-color: #EDF6DF;
+  color: #556611;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  margin-top: 0.2rem;
+}
+
+/* RTL Layout Support (Arabic & Urdu) */
+[dir="rtl"] {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+[dir="rtl"] .navbar-brand {
+  margin-left: 1rem !important;
+  margin-right: 0 !important;
+}
+
+[dir="rtl"] .chart-caption {
+  border-left: none !important;
+  border-right: 3px solid var(--brand-primary) !important;
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm) !important;
+}
+
+[dir="rtl"] .value-box::before {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .map-popup-val {
+  text-align: left !important;
+}
+
+[dir="rtl"] .regression-metric-pill {
+  margin-right: 0 !important;
+  margin-left: 0.4rem !important;
+}

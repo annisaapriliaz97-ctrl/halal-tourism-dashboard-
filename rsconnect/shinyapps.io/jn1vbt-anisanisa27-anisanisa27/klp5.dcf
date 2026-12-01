@@ -1,0 +1,14 @@
+name: klp5
+title: klp5
+username: jn1vbt-anisanisa27-anisanisa27
+account: jn1vbt-anisanisa27-anisanisa27
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18498469
+appGuid:
+bundleId: 12889500
+url: https://jn1vbt-anisanisa27-anisanisa27.shinyapps.io/klp5/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .RData|.RDataTmp|.RDataTmp1|.Renviron|.Renviron.txt|baca_data.R|benchmark_load.R|benchmark_nn.R|benchmark_popups.R|benchmark_vec_popups.R|check_deploy.R|check_fac.R|check_full_size.R|check_missing_ko.R|check_osm_dups.R|check_tr_keys.R|deploy.R|expand_translations.R|explore_quality.R|generate_full_translations.R|inspect_coords.R|inspect_data.R|inspect_destination_types.R|inspect_distance_metrics.R|inspect_duplicates.R|inspect_halal_status.R|inspect_html.R|inspect_masjid_fr.R|inspect_regions.R|inspect_thai_korea.R|inspect_thailand_provinces.R|install_ne.R|list_en_keys.R|optimalkan_data.R|prep_tr.R|run_local.R|save_full_data.R|siapkan_data.R|siapkan_shapes.R|struktur_data.txt|test_all_filters.R|test_app_http.R|test_app_load.R|test_drop_rules.R|test_encoding.R|test_gis_pkgs.R|test_join_detail.R|test_join_perfect.R|test_models.R|test_ne_options.R|test_ne_shapes.R|test_prov_mapping.R|test_server_modules.R|test_shape_prep.R|test_spatial_all.R|test_spatial_join.R|test_thai_prov_split.R|test_tr.R|test_ui_render.R|verify_all_points.R|verify_filter_logic.R
